@@ -8,6 +8,7 @@ import InAction from '@/components/home/InAction';
 import DarkBento from '@/components/home/DarkBento';
 import BigNumber from '@/components/home/BigNumber';
 import FinalCTA from '@/components/home/FinalCTA';
+import PricingSection from '@/components/PricingSection';
 
 // Lazy load below-the-fold components
 const Footer = dynamic(() => import('@/components/Footer'));
@@ -23,6 +24,7 @@ export default function Home() {
       <InAction />
       <DarkBento />
       <BigNumber />
+      <PricingSection />
       <FinalCTA />
       <Footer />
     </main>
