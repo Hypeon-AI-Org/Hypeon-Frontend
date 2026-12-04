@@ -24,6 +24,32 @@ function Navbar() {
     setMobileDropdown(null);
   }, []);
 
+  // "Pricing" links to the home page's #pricing section. Already on the home
+  // page: glide there (through Lenis on desktop, natively on phones) instead
+  // of jumping. The short wait lets the phone menu release its scroll lock.
+  const goToPricing = useCallback((e: React.MouseEvent) => {
+    closeMobile();
+    if (pathname !== "/") return;
+    e.preventDefault();
+    // Sections above load media and grow while the page scrolls past them,
+    // which moves the target, so re-aim until it settles under the navbar.
+    const NAV_OFFSET = 96;
+    const aim = (triesLeft: number) => {
+      const el = document.getElementById("pricing");
+      if (!el) return;
+      if (Math.abs(el.getBoundingClientRect().top - NAV_OFFSET) < 4 || triesLeft === 0) return;
+      const lenis = (window as unknown as { __lenis?: { scrollTo: (t: HTMLElement) => void } }).__lenis;
+      // both honour the section's scroll-mt-24 (96px), so no extra offset
+      if (lenis) lenis.scrollTo(el);
+      else el.scrollIntoView({ behavior: "smooth" });
+      window.setTimeout(() => aim(triesLeft - 1), 900);
+    };
+    window.setTimeout(() => {
+      history.replaceState(null, "", "/#pricing");
+      aim(3);
+    }, 50);
+  }, [pathname, closeMobile]);
+
   // Lock body scroll when mobile menu is open
   useEffect(() => {
     if (mobileMenuOpen) {
@@ -211,6 +237,10 @@ function Navbar() {
               Free tools
             </Link>
 
+            <Link href="/#pricing" onClick={goToPricing} className={`text-sm sm:text-base font-medium hover:opacity-70 transition-opacity ${isDark ? "text-white" : "text-black"}`}>
+              Pricing
+            </Link>
+
 
           </div>
 
@@ -339,6 +369,14 @@ function Navbar() {
               className={`mt-2 flex min-h-[48px] items-center rounded-xl border px-3 text-[15px] font-semibold transition-colors ${isDark ? "border-white/10 bg-[#1c1512] text-white hover:bg-white/[0.06]" : "border-slate-200 bg-white text-slate-900 hover:bg-slate-50"}`}
             >
               Free tools
+            </Link>
+
+            <Link
+              href="/#pricing"
+              onClick={goToPricing}
+              className={`mt-2 flex min-h-[48px] items-center rounded-xl border px-3 text-[15px] font-semibold transition-colors ${isDark ? "border-white/10 bg-[#1c1512] text-white hover:bg-white/[0.06]" : "border-slate-200 bg-white text-slate-900 hover:bg-slate-50"}`}
+            >
+              Pricing
             </Link>
 
             <div className={`my-4 h-px w-full ${isDark ? "bg-white/10" : "bg-slate-200"}`} />
