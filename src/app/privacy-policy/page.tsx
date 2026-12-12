@@ -24,7 +24,7 @@ export default function PrivacyPolicyPage() {
 
           <p className="mt-2 text-sm text-slate-500">
             <strong className="font-medium text-slate-700">
-              Last Updated: September 18, 2026
+              Last Updated: December 12, 2026
             </strong>
             <br />
             <strong className="font-medium text-slate-700">
@@ -930,7 +930,45 @@ export default function PrivacyPolicyPage() {
           </p>
 
           <h2 className="mt-12 text-xl font-medium text-slate-900">
-            17. Changes to This Privacy Policy
+            17. Hypeon for Chrome (Browser Extension)
+          </h2>
+          <p className="mt-3">
+            Hypeon for Chrome works only when you click its button. When you do,
+            it:
+          </p>
+          <ul className="mt-2 list-disc list-inside space-y-1">
+            <li>
+              reads the address of the website you have open, to find that
+              brand&apos;s ads;
+            </li>
+            <li>
+              on a product page, reads the product&apos;s name, price and image,
+              so you can start an ad from it in Hypeon Studio;
+            </li>
+            <li>
+              sends that website address to Hypeon&apos;s servers
+              (app.hypeon.ai), which return the brand&apos;s ads from public ad
+              libraries;
+            </li>
+            <li>
+              keeps you signed in by storing a sign-in token on your device.
+            </li>
+          </ul>
+          <p className="mt-3">
+            It does not read pages you don&apos;t open it on, does not track your
+            browsing, and does not collect your browsing history. When you click
+            &quot;Make an ad like this&quot; or &quot;Create ads in Studio&quot;,
+            the ad or product you chose is sent to Hypeon Studio.
+          </p>
+          <p className="mt-3">
+            We don&apos;t sell this data or share it with third parties, and we
+            use it only to provide the extension&apos;s features. Signing out of
+            the extension removes the sign-in token from your device. For
+            questions, contact <ContactEmail />.
+          </p>
+
+          <h2 className="mt-12 text-xl font-medium text-slate-900">
+            18. Changes to This Privacy Policy
           </h2>
           <p className="mt-3">
             We may update this Privacy Policy from time to time to reflect
@@ -955,7 +993,7 @@ export default function PrivacyPolicyPage() {
           </p>
 
           <h2 className="mt-12 text-xl font-medium text-slate-900">
-            18. Contact Us
+            19. Contact Us
           </h2>
           <p className="mt-3">
             If you have any questions, concerns, complaints, or requests regarding
