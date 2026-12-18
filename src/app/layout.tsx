@@ -119,6 +119,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             {getMetaPixelBootstrapScript()}
           </Script>
         )}
+        {/* Trybe attribution pixel (custom domain track.hypeon.ai): credits a
+            sale to the creator who sent the visitor. Marketing consent, same as
+            the Meta pixel. Public ids only; the Orders API key is server-side. */}
+        {allowMetaPixel && (
+          <Script id="trybe-pixel" strategy="afterInteractive">
+            {`(function(w,d,p,s,u,pl,at) {
+  w._trybe = w._trybe || { pixelCode: p, storeId: s, platform: pl, autoTracking: at, customDomain: "track.hypeon.ai", serviceUrl: "https://j.jointrybe.com" };
+  var script = d.createElement('script');
+  script.src = u + '/pixel.js';
+  script.async = true;
+  script.setAttribute('data-pixel-code', p);
+  script.setAttribute('data-store-id', s);
+  script.setAttribute('data-platform', pl);
+  script.setAttribute('data-auto-tracking', at);
+  d.head.appendChild(script);
+})(window, document, "px_37624fe9d26c", "cc877dc7-0bb4-4089-a9a9-faf10c3002ed", "https://track.hypeon.ai", "CUSTOM", "false");`}
+          </Script>
+        )}
         <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL@24,400,0&display=swap" rel="stylesheet" />
       </head>
       <body className="antialiased selection:bg-neutral-100 selection:text-inherit relative font-sans ">
