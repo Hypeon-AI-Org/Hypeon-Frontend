@@ -61,16 +61,16 @@ export default function PrivacyPolicyPage() {
           </h2>
 
           <p className="mt-3">
-            <strong>Legal Entity:</strong> HYPEON INC
+            <strong>Legal Entity:</strong> Hypeon Technologies FZ-LLC
           </p>
           <p className="mt-2">
             <strong>Registered Address:</strong>
             <br />
-            28 Geary St, Ste 650, Suite #167
+            FDRK8510, Compass Building, Al Shohada Road
             <br />
-            San Francisco, CA 94108
+            Al Hamra Industrial Zone-FZ, Ras Al Khaimah
             <br />
-            United States
+            United Arab Emirates
           </p>
           <p className="mt-2">
             <strong>Data Protection Contact:</strong> <ContactEmail />
@@ -1005,13 +1005,13 @@ export default function PrivacyPolicyPage() {
           <p className="mt-3">
             <strong>Mail:</strong>
             <br />
-            HYPEON INC
+            Hypeon Technologies FZ-LLC
             <br />
-            28 Geary St, Ste 650, Suite #167
+            FDRK8510, Compass Building, Al Shohada Road
             <br />
-            San Francisco, CA 94108
+            Al Hamra Industrial Zone-FZ, Ras Al Khaimah
             <br />
-            United States
+            United Arab Emirates
           </p>
           <p className="mt-3">
             We aim to respond to all inquiries within 30 days. If you are

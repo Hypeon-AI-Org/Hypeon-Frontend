@@ -90,7 +90,7 @@ export default function Footer() {
 
         <div className="mt-16 flex flex-col gap-4 border-t border-black/10 pt-6 md:flex-row md:items-center md:justify-between">
           <p className="text-[14px] leading-[21px] text-black">
-            Copyright © {new Date().getFullYear()} HypeOn AI Inc.
+            Copyright © {new Date().getFullYear()} Hypeon Technologies FZ-LLC.
           </p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
             <button

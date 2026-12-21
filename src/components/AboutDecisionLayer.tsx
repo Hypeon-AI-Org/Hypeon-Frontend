@@ -37,7 +37,7 @@ function Counter({ value, visible }: { value: string; visible: boolean }) {
 const cards = [
   { value: '+13', label: 'Team members' },
   { value: '+10', label: 'Data sources analyzed' },
-  { value: '2025', label: 'Founded · San Francisco' },
+  { value: '2025', label: 'Founded · Ras Al Khaimah, UAE' },
 ];
 
 export default function AboutDecisionLayer() {
