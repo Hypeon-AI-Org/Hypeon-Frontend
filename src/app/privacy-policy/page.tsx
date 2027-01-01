@@ -24,7 +24,7 @@ export default function PrivacyPolicyPage() {
 
           <p className="mt-2 text-sm text-slate-500">
             <strong className="font-medium text-slate-700">
-              Last Updated: December 12, 2026
+              Last Updated: January 1, 2027
             </strong>
             <br />
             <strong className="font-medium text-slate-700">
@@ -967,8 +967,52 @@ export default function PrivacyPolicyPage() {
             questions, contact <ContactEmail />.
           </p>
 
+          <h2
+            id="slack"
+            className="mt-12 scroll-mt-28 text-xl font-medium text-slate-900"
+          >
+            18. Hypeon in Slack
+          </h2>
+          <p className="mt-3">
+            You can add Hypeon to Slack and ask Slackbot about competitor ads.
+            Our Slack app asks for one permission, to connect Slackbot to
+            Hypeon. It cannot read your Slack messages, channels, files or
+            member list.
+          </p>
+          <ul className="mt-2 list-disc list-inside space-y-1">
+            <li>
+              <strong>When the app is installed,</strong> Slack sends us the
+              workspace&apos;s name and ID, the installer&apos;s Slack user ID
+              and an access token for the app. We use this only to finish the
+              installation. We do not store it.
+            </li>
+            <li>
+              <strong>When you ask a question,</strong> Slackbot decides what to
+              send us, such as a brand name and a country. We receive that
+              request, not your conversation. We record it with your Hypeon user
+              ID to run the service and prevent abuse, and keep that record for
+              365 days.
+            </li>
+            <li>
+              <strong>Data we receive but don&apos;t use:</strong> Slack also
+              includes your Slack user ID and your workspace or organization ID
+              with each request. We don&apos;t use or store them.
+            </li>
+            <li>
+              <strong>What we send back</strong> is ad data from Hypeon. Slack
+              then handles it under your agreement with Slack and Slack&apos;s
+              own privacy policy.
+            </li>
+            <li>We do not use data from Slack to train AI models.</li>
+          </ul>
+          <p className="mt-3">
+            To stop, disconnect Hypeon in Slackbot, or ask a workspace admin to
+            remove the app from Slack. To see or delete the data we hold about
+            you, contact <ContactEmail />.
+          </p>
+
           <h2 className="mt-12 text-xl font-medium text-slate-900">
-            18. Changes to This Privacy Policy
+            19. Changes to This Privacy Policy
           </h2>
           <p className="mt-3">
             We may update this Privacy Policy from time to time to reflect
@@ -993,7 +1037,7 @@ export default function PrivacyPolicyPage() {
           </p>
 
           <h2 className="mt-12 text-xl font-medium text-slate-900">
-            19. Contact Us
+            20. Contact Us
           </h2>
           <p className="mt-3">
             If you have any questions, concerns, complaints, or requests regarding
