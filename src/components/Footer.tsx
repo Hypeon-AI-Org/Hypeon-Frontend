@@ -16,6 +16,7 @@ const COLUMNS = [
       { label: "HypeOn Intelligence", href: "/products" },
       { label: "HypeOn Studio", href: "/studio" },
       { label: "HypeOn Analytics", href: "/analytics" },
+      { label: "HypeOn for Slack", href: "/slack" },
       { label: "Pricing", href: "/pricing" },
     ],
   },
