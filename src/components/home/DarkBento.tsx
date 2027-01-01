@@ -6,6 +6,7 @@ import { motion, useInView, useReducedMotion } from 'framer-motion';
 import { Flame } from 'lucide-react';
 import { SiGoogle, SiMeta, SiShopify, SiTiktok } from 'react-icons/si';
 import logo from '../../../assets/HypeOn_Logo.png';
+import ConnectorsCard from './ConnectorsCard';
 import { Accent, Container, DarkButton, DarkCard } from './ui';
 
 const ugcPoster = (f: string) => encodeURI(`/ugc video/posters/${f}.jpg`);
@@ -386,6 +387,7 @@ export default function DarkBento() {
           visual={<IsoStack />}
           tall
         />
+        <ConnectorsCard />
       </Container>
     </section>
   );
